@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+discord.py
+asyncpg
+httpx
+python-multipart
